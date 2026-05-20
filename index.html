@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário!!!!</title>
+
+    <style>
+        body{
+            background-color: #550e88;
+            display: flex;
+            height: 90vh;
+            align-items: center;
+            flex-direction: row;
+            justify-content: center;
+        }
+
+        .painel{
+            background-color: #9370DB;
+            margin: 0 auto;
+            width: 90%;
+            max-width: 1400px;
+            height: 600px;
+            border-radius: 50px;
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        .painel h1 {
+            color: black;
+            font-size: 3rem;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .fotos-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .foto {
+            flex: 1;
+            min-width: 200px;
+            max-width: 280px;
+            height: 350px;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0 0 20px 2px rgba(0, 0, 0, .1);
+        }
+
+        .foto img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .foto img:hover {
+            transform: scale(1.1);
+        }
+
+        .foto:hover {
+            transform: scale(1.15);
+            box-shadow: 0 0 30px 5px rgba(255, 255, 255, 0.4);
+            z-index: 1;
+        }
+
+
+        @media (max-width: 768px) {
+            .painel {
+                height: auto;
+                padding: 20px;
+            }
+
+            .fotos-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .foto {
+                width: 100%;
+                max-width: 300px;
+                height: 250px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="painel">
+        <h1>Feliz aniversário Mafê<3 </h1>
+
+        <div class="fotos-container">
+            <div class="foto" class="foto" id="foto1" onclick="acaoFoto1()"> <img src="mafe 1.jpeg" alt="Mafê 1"> </div>
+            <div class="foto" class="foto" id="foto2" onclick="acaoFoto2()"> <img src="mafe 2.jpeg" alt="Mafê 2"> </div>
+            <div class="foto" class="foto" id="foto3" onclick="acaoFoto3()"> <img src="gatos.jpg" alt="Mafê 3"> </div>
+            <div class="foto" class="foto" id="foto4" onclick="acaoFoto4()"> <img src="mafe 3.jpeg" alt="Mafê 4"> </div>
+            <div class="foto" class="foto" id="foto5" onclick="acaoFoto5()"> <img src="mafe5.jpg" alt="Mafê 5"> </div>
+        </div>
+
+    </div>
+
+    <script>
+        function acaoFoto1() {
+            window.location.href = "http://127.0.0.1:5500/painel2.html";
+        }
+
+         function acaoFoto2() {
+            window.location.href = "https://youtube.com/shorts/cllqvrtdBVM";
+        }
+
+         function acaoFoto3() {
+            window.location.href = "https://open.spotify.com/playlist/2rSq6Dsb29IGhSkHSCae6A?si=660e401f2517412";
+        }
+
+         function acaoFoto4() {
+            window.location.href = "https://letterboxd.com/rabelozz/list/nossos-filmes/";
+        }
+
+         function acaoFoto5() {
+            window.location.href = "http://127.0.0.1:5500/painel3.html";
+        }
+        
+
+    </script>
+
+</body>
+</html>
